@@ -692,9 +692,15 @@ footer li a:hover {
     position: static
   }
 
+  .nav{
+    width: 92%;
+  }
+
   .hero-grid, .layout, .comm, .fgrid, .authors {
     grid-template-columns: 1fr
   }
+
+
 
   .post {
     grid-template-columns: 1fr
